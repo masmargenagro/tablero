@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-01T14:41:00-03:00",
-  "actualizado_texto": "Martes 01/12/2026, 14:41 h",
+  "actualizado": "2026-12-01T21:41:00-03:00",
+  "actualizado_texto": "Martes 01/12/2026, 21:41 h",
   "pizarra": {
     "fecha": "30/11/2026",
     "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario (girasol y sorgo: S/C, precio estimativo de la Cámara)",
@@ -49,8 +49,8 @@
     ]
   },
   "dolar": {
-    "fecha": "30/11/2026",
-    "fuente": "BNA (divisa vía Ruralnet; billete vía El Litoral/Ámbito), mercado mayorista (Ámbito), relevamiento de mercado (MEP, blue: El Litoral) – cierres del 30/11",
+    "fecha": "01/12/2026",
+    "fuente": "BNA billete (Ámbito/El Litoral), mayorista (Ámbito), MEP y blue (El Litoral) – cierres del 01/12; divisa BNA: último dato confirmado, 30/11 (Ruralnet)",
     "cotizaciones": [
       {
         "id": "divisa",
@@ -62,26 +62,26 @@
       {
         "id": "bna",
         "nombre": "Oficial BNA",
-        "compra": 1580.0,
-        "venta": 1630.0
+        "compra": 1590.0,
+        "venta": 1640.0
       },
       {
         "id": "mayorista",
         "nombre": "Mayorista",
         "compra": null,
-        "venta": 1610.0
+        "venta": 1617.0
       },
       {
         "id": "mep",
         "nombre": "MEP",
         "compra": null,
-        "venta": 1654.22
+        "venta": 1655.04
       },
       {
         "id": "blue",
         "nombre": "Blue",
-        "compra": 1660.0,
-        "venta": 1680.0
+        "compra": 1645.0,
+        "venta": 1665.0
       }
     ]
   },
@@ -211,13 +211,13 @@
     ]
   },
   "hacienda": {
-    "fecha": "27/11/2026",
-    "fuente": "Mercado Agroganadero de Cañuelas – precios definitivos",
+    "fecha": "01/12/2026",
+    "fuente": "Mercado Agroganadero de Cañuelas – INMAG e índice general de la rueda del 01/12 (vía La Nación); novillito, vaquillona y vaca: promedios definitivos de la rueda del 27/11 (sin promedios publicados del 01/12)",
     "categorias": [
       {
         "id": "novillo",
         "nombre": "Novillo (INMAG)",
-        "ars_kg": 4061.44
+        "ars_kg": 3938.48
       },
       {
         "id": "novillito",
@@ -235,7 +235,7 @@
         "ars_kg": 2674.18
       }
     ],
-    "indice_general": 3460.01
+    "indice_general": 3573.68
   },
   "chicago": {
     "fecha": "27/11/2026",
