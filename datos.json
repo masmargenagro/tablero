@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-02T21:41:00-03:00",
-  "actualizado_texto": "Miércoles 02/12/2026, 21:41 h",
+  "actualizado": "2026-12-03T14:41:00-03:00",
+  "actualizado_texto": "Jueves 03/12/2026, 14:41 h",
   "pizarra": {
-    "fecha": "01/12/2026",
-    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 01/12 (vía Agrofy, PrecioGrano y Radio Rafaela). Maíz y girasol: S/C, precio estimativo de la Cámara. Sorgo: sin dato confirmado del 01/12, se mantiene el estimativo del 30/11",
-    "tc_divisa_bna_comprador": 1608.0,
+    "fecha": "02/12/2026",
+    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 02/12 (vía Radio Rafaela y Cadena Láser). Girasol: S/C, precio estimativo de la Cámara. Sorgo: sin dato confirmado del 02/12, se mantiene el estimativo del 30/11",
+    "tc_divisa_bna_comprador": 1606.0,
     "granos": [
       {
         "id": "soja",
         "nombre": "Soja",
-        "ars": 580000,
-        "usd": 360.7,
-        "ars_ant": 570000,
+        "ars": 575000,
+        "usd": 358.03,
+        "ars_ant": 580000,
         "estimado": false
       },
       {
         "id": "maiz",
         "nombre": "Maíz",
-        "ars": 276600,
-        "usd": 172.01,
-        "ars_ant": 272200,
-        "estimado": true
+        "ars": 282660,
+        "usd": 176.0,
+        "ars_ant": 276600,
+        "estimado": false
       },
       {
         "id": "trigo",
         "nombre": "Trigo",
-        "ars": 299100,
-        "usd": 186.01,
-        "ars_ant": 291390,
+        "ars": 313170,
+        "usd": 195.0,
+        "ars_ant": 299100,
         "estimado": false
       },
       {
         "id": "girasol",
         "nombre": "Girasol",
-        "ars": 723600,
+        "ars": 722700,
         "usd": 450.0,
-        "ars_ant": 728460,
+        "ars_ant": 723600,
         "estimado": true
       },
       {
@@ -50,14 +50,14 @@
   },
   "dolar": {
     "fecha": "02/12/2026",
-    "fuente": "BNA billete, mayorista, MEP y blue: cierres del 02/12 (Ámbito). Divisa BNA: sin dato publicado del 02/12, se mantiene la del 01/12 (Ruralnet)",
+    "fuente": "BNA billete, mayorista, MEP y blue: cierres del 02/12 (Ámbito). Divisa BNA comprador: tipo de cambio usado por la Cámara Arbitral en la pizarra del 02/12 (vendedor sin dato publicado)",
     "cotizaciones": [
       {
         "id": "divisa",
         "nombre": "Divisa BNA",
-        "compra": 1608.0,
-        "venta": 1617.0,
-        "fecha": "01/12/2026"
+        "compra": 1606.0,
+        "venta": null,
+        "fecha": "02/12/2026"
       },
       {
         "id": "bna",
@@ -232,7 +232,7 @@
       {
         "id": "vaca",
         "nombre": "Vaca",
-        "ars_kg": 2616.31
+        "ars_kg": 2630.08
       }
     ],
     "indice_general": 3452.81
