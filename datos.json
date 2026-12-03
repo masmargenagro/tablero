@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-02T14:41:00-03:00",
-  "actualizado_texto": "Miércoles 02/12/2026, 14:41 h",
+  "actualizado": "2026-12-02T21:41:00-03:00",
+  "actualizado_texto": "Miércoles 02/12/2026, 21:41 h",
   "pizarra": {
     "fecha": "01/12/2026",
     "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 01/12 (vía Agrofy, PrecioGrano y Radio Rafaela). Maíz y girasol: S/C, precio estimativo de la Cámara. Sorgo: sin dato confirmado del 01/12, se mantiene el estimativo del 30/11",
@@ -49,8 +49,8 @@
     ]
   },
   "dolar": {
-    "fecha": "01/12/2026",
-    "fuente": "Divisa BNA (Ruralnet), BNA billete, mayorista, MEP y blue (Ámbito) – cierres del 01/12",
+    "fecha": "02/12/2026",
+    "fuente": "BNA billete, mayorista, MEP y blue: cierres del 02/12 (Ámbito). Divisa BNA: sin dato publicado del 02/12, se mantiene la del 01/12 (Ruralnet)",
     "cotizaciones": [
       {
         "id": "divisa",
@@ -69,40 +69,40 @@
         "id": "mayorista",
         "nombre": "Mayorista",
         "compra": null,
-        "venta": 1617.0
+        "venta": 1615.0
       },
       {
         "id": "mep",
         "nombre": "MEP",
         "compra": null,
-        "venta": 1657.79
+        "venta": 1653.76
       },
       {
         "id": "blue",
         "nombre": "Blue",
-        "compra": 1645.0,
-        "venta": 1665.0
+        "compra": 1650.0,
+        "venta": 1670.0
       }
     ]
   },
   "futuros_a3": {
-    "fecha": "30/11/2026",
-    "fuente": "A3 Mercados (ex Matba-Rofex), cotización informada por BCR",
+    "fecha": "01/12/2026",
+    "fuente": "A3 Mercados (ex Matba-Rofex), cotización del 01/12 informada por BCR",
     "contratos": [
       {
         "grano": "Soja",
         "posicion": "Ene 2027",
-        "usd": 359.0
+        "usd": 360.9
       },
       {
         "grano": "Maíz",
         "posicion": "Dic 2026",
-        "usd": 177.5
+        "usd": 178.0
       },
       {
         "grano": "Trigo",
         "posicion": "Dic 2026",
-        "usd": 194.5
+        "usd": 195.0
       }
     ]
   },
@@ -212,12 +212,12 @@
   },
   "hacienda": {
     "fecha": "02/12/2026",
-    "fuente": "Mercado Agroganadero de Cañuelas – novillito, vaquillona y vaca: promedios definitivos de la rueda del 02/12 (vía Radio Rafaela); INMAG e índice general: rueda del 01/12 (sin dato publicado del 02/12)",
+    "fuente": "Mercado Agroganadero de Cañuelas, rueda del 02/12 – INMAG e índice general (vía La Nación); novillito, vaquillona y vaca: promedios definitivos (vía Radio Rafaela)",
     "categorias": [
       {
         "id": "novillo",
         "nombre": "Novillo (INMAG)",
-        "ars_kg": 3938.48
+        "ars_kg": 3773.61
       },
       {
         "id": "novillito",
@@ -235,7 +235,7 @@
         "ars_kg": 2616.31
       }
     ],
-    "indice_general": 3573.68
+    "indice_general": 3452.81
   },
   "chicago": {
     "fecha": "01/12/2026",
