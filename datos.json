@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-03T14:41:00-03:00",
-  "actualizado_texto": "Jueves 03/12/2026, 14:41 h",
+  "actualizado": "2026-12-03T21:41:00-03:00",
+  "actualizado_texto": "Jueves 03/12/2026, 21:41 h",
   "pizarra": {
     "fecha": "02/12/2026",
-    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 02/12 (vía Radio Rafaela y Cadena Láser). Girasol: S/C, precio estimativo de la Cámara. Sorgo: sin dato confirmado del 02/12, se mantiene el estimativo del 30/11",
+    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 02/12 (tabla BCR; US$ con divisa BNA comprador informada por la Cámara, vía Radio Rafaela y Cadena Láser). Girasol: S/C, precio estimativo de la Cámara. Sorgo: precio oficial del 02/12 (01/12 S/C)",
     "tc_divisa_bna_comprador": 1606.0,
     "granos": [
       {
@@ -41,16 +41,16 @@
       {
         "id": "sorgo",
         "nombre": "Sorgo",
-        "ars": 296190,
+        "ars": 297110,
         "usd": 185.0,
-        "ars_ant": 290000,
-        "estimado": true
+        "ars_ant": null,
+        "estimado": false
       }
     ]
   },
   "dolar": {
-    "fecha": "02/12/2026",
-    "fuente": "BNA billete, mayorista, MEP y blue: cierres del 02/12 (Ámbito). Divisa BNA comprador: tipo de cambio usado por la Cámara Arbitral en la pizarra del 02/12 (vendedor sin dato publicado)",
+    "fecha": "03/12/2026",
+    "fuente": "BNA billete, mayorista, MEP y blue: cierres del 03/12 (Ámbito). Divisa BNA comprador: tipo de cambio usado por la Cámara Arbitral en la pizarra del 02/12 (vendedor sin dato publicado)",
     "cotizaciones": [
       {
         "id": "divisa",
@@ -62,37 +62,37 @@
       {
         "id": "bna",
         "nombre": "Oficial BNA",
-        "compra": 1590.0,
-        "venta": 1640.0
+        "compra": 1595.0,
+        "venta": 1645.0
       },
       {
         "id": "mayorista",
         "nombre": "Mayorista",
         "compra": null,
-        "venta": 1615.0
+        "venta": 1618.0
       },
       {
         "id": "mep",
         "nombre": "MEP",
         "compra": null,
-        "venta": 1653.76
+        "venta": 1656.21
       },
       {
         "id": "blue",
         "nombre": "Blue",
-        "compra": 1650.0,
-        "venta": 1670.0
+        "compra": 1645.0,
+        "venta": 1665.0
       }
     ]
   },
   "futuros_a3": {
-    "fecha": "01/12/2026",
-    "fuente": "A3 Mercados (ex Matba-Rofex), cotización del 01/12 informada por BCR",
+    "fecha": "02/12/2026",
+    "fuente": "A3 Mercados (ex Matba-Rofex), cotización del 02/12 informada por BCR",
     "contratos": [
       {
         "grano": "Soja",
         "posicion": "Ene 2027",
-        "usd": 360.9
+        "usd": 360.0
       },
       {
         "grano": "Maíz",
@@ -102,7 +102,7 @@
       {
         "grano": "Trigo",
         "posicion": "Dic 2026",
-        "usd": 195.0
+        "usd": 202.0
       }
     ]
   },
