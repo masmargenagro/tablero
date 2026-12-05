@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-04T14:41:00-03:00",
-  "actualizado_texto": "Viernes 04/12/2026, 14:41 h",
+  "actualizado": "2026-12-04T21:41:00-03:00",
+  "actualizado_texto": "Viernes 04/12/2026, 21:41 h",
   "pizarra": {
     "fecha": "03/12/2026",
     "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 03/12 (cac.bcr.com.ar; US$ con TC BNA divisa comprador 03/12 informado por la Cámara). Girasol y sorgo: S/C, precio estimativo de la Cámara (girasol protestado por alto y rectificado a S/C)",
@@ -49,14 +49,14 @@
     ]
   },
   "dolar": {
-    "fecha": "03/12/2026",
-    "fuente": "BNA billete, mayorista, MEP y blue: cierres del 03/12 (Ámbito). Divisa BNA comprador: tipo de cambio usado por la Cámara Arbitral en la pizarra del 03/12 (vendedor sin dato publicado)",
+    "fecha": "04/12/2026",
+    "fuente": "BNA billete, mayorista y blue: cierres del 04/12 (Ámbito); MEP: cierre del 04/12 (El Litoral). Divisa BNA: comprador usado por la Cámara Arbitral en la pizarra del 03/12 y vendedor del 03/12 (Ruralnet)",
     "cotizaciones": [
       {
         "id": "divisa",
         "nombre": "Divisa BNA",
         "compra": 1609.0,
-        "venta": null,
+        "venta": 1618.0,
         "fecha": "03/12/2026"
       },
       {
@@ -69,19 +69,19 @@
         "id": "mayorista",
         "nombre": "Mayorista",
         "compra": null,
-        "venta": 1618.0
+        "venta": 1621.0
       },
       {
         "id": "mep",
         "nombre": "MEP",
         "compra": null,
-        "venta": 1656.21
+        "venta": 1656.13
       },
       {
         "id": "blue",
         "nombre": "Blue",
-        "compra": 1645.0,
-        "venta": 1665.0
+        "compra": 1640.0,
+        "venta": 1660.0
       }
     ]
   },
@@ -238,26 +238,26 @@
     "indice_general": 3452.81
   },
   "chicago": {
-    "fecha": "01/12/2026",
-    "fuente": "CBOT – cierre del 01/12 (tabla BCR vía Ruralnet)",
+    "fecha": "03/12/2026",
+    "fuente": "CBOT – cierre del 03/12 (tabla de precios de cierre en US$/t vía Ruralnet)",
     "contratos": [
       {
         "grano": "Soja",
         "posicion": "Ene 2027",
-        "usd": 467.02,
-        "var": 4.5
+        "usd": 463.71,
+        "var": -4.78
       },
       {
         "grano": "Maíz",
         "posicion": "Dic 2026",
-        "usd": 175.58,
-        "var": 2.07
+        "usd": 177.16,
+        "var": 0.39
       },
       {
         "grano": "Trigo",
         "posicion": "Dic 2026",
-        "usd": 207.42,
-        "var": 1.47
+        "usd": 206.32,
+        "var": -1.1
       }
     ]
   }
