@@ -1,49 +1,49 @@
 {
-  "actualizado": "2026-12-07T14:41:00-03:00",
-  "actualizado_texto": "Lunes 07/12/2026, 14:41 h",
+  "actualizado": "2026-12-09T14:41:00-03:00",
+  "actualizado_texto": "Miércoles 09/12/2026, 14:41 h",
   "pizarra": {
-    "fecha": "03/12/2026",
-    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 03/12 (cac.bcr.com.ar; US$ con TC BNA divisa comprador 03/12 informado por la Cámara). Girasol y sorgo: S/C, precio estimativo de la Cámara (girasol protestado por alto y rectificado a S/C)",
-    "tc_divisa_bna_comprador": 1609.0,
+    "fecha": "04/12/2026",
+    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 04/12 (cac.bcr.com.ar; US$ con TC BNA divisa comprador 04/12 $1.612 informado por la Cámara). Sorgo: S/C, precio estimativo de la Cámara. Sin pizarra el 07/12 (día no laborable) ni el 08/12 (feriado); la del 09/12 aún no publicada",
+    "tc_divisa_bna_comprador": 1612.0,
     "granos": [
       {
         "id": "soja",
         "nombre": "Soja",
         "ars": 575000,
-        "usd": 357.36,
+        "usd": 356.7,
         "ars_ant": 575000,
         "estimado": false
       },
       {
         "id": "maiz",
         "nombre": "Maíz",
-        "ars": 288000,
-        "usd": 178.99,
-        "ars_ant": 282660,
+        "ars": 290000,
+        "usd": 179.9,
+        "ars_ant": 288000,
         "estimado": false
       },
       {
         "id": "trigo",
         "nombre": "Trigo",
-        "ars": 318600,
-        "usd": 198.01,
-        "ars_ant": 313170,
+        "ars": 322400,
+        "usd": 200.0,
+        "ars_ant": 318600,
         "estimado": false
       },
       {
         "id": "girasol",
         "nombre": "Girasol",
-        "ars": 716000,
-        "usd": 445.0,
-        "ars_ant": 722700,
-        "estimado": true
+        "ars": 693160,
+        "usd": 430.0,
+        "ars_ant": 716000,
+        "estimado": false
       },
       {
         "id": "sorgo",
         "nombre": "Sorgo",
-        "ars": 297670,
+        "ars": 298220,
         "usd": 185.0,
-        "ars_ant": 297110,
+        "ars_ant": 297670,
         "estimado": true
       }
     ]
