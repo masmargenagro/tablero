@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-09T14:41:00-03:00",
-  "actualizado_texto": "Miércoles 09/12/2026, 14:41 h",
+  "actualizado": "2026-12-09T21:41:00-03:00",
+  "actualizado_texto": "Miércoles 09/12/2026, 21:41 h",
   "pizarra": {
     "fecha": "04/12/2026",
-    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 04/12 (cac.bcr.com.ar; US$ con TC BNA divisa comprador 04/12 $1.612 informado por la Cámara). Sorgo: S/C, precio estimativo de la Cámara. Sin pizarra el 07/12 (día no laborable) ni el 08/12 (feriado); la del 09/12 aún no publicada",
+    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 04/12 (cac.bcr.com.ar; US$ con TC BNA divisa comprador 04/12 $1.612 informado por la Cámara). Sorgo: S/C, precio estimativo de la Cámara. Sin pizarra el 07/12 (día no laborable) ni el 08/12 (feriado); la del 09/12 no figuraba publicada al cierre de esta actualización",
     "tc_divisa_bna_comprador": 1612.0,
     "granos": [
       {
@@ -49,8 +49,8 @@
     ]
   },
   "dolar": {
-    "fecha": "04/12/2026",
-    "fuente": "BNA billete, mayorista y blue: cierres del 04/12 (Ámbito); MEP: cierre del 04/12 (El Litoral). Divisa BNA: comprador/vendedor del 04/12 (Ruralnet; comprador de referencia $1.612 también citado por TN/Examedia)",
+    "fecha": "09/12/2026",
+    "fuente": "BNA billete, mayorista, MEP y blue: cierres del 09/12 (Ámbito; BNA y MEP coinciden con El Litoral). Divisa BNA: comprador/vendedor del 04/12 (último dato confirmado; comprador $1.612 informado por la Cámara Arbitral)",
     "cotizaciones": [
       {
         "id": "divisa",
@@ -62,26 +62,26 @@
       {
         "id": "bna",
         "nombre": "Oficial BNA",
-        "compra": 1595.0,
-        "venta": 1645.0
+        "compra": 1600.0,
+        "venta": 1650.0
       },
       {
         "id": "mayorista",
         "nombre": "Mayorista",
         "compra": null,
-        "venta": 1621.0
+        "venta": 1625.0
       },
       {
         "id": "mep",
         "nombre": "MEP",
         "compra": null,
-        "venta": 1656.13
+        "venta": 1658.8
       },
       {
         "id": "blue",
         "nombre": "Blue",
-        "compra": 1640.0,
-        "venta": 1660.0
+        "compra": 1655.0,
+        "venta": 1675.0
       }
     ]
   },
@@ -211,13 +211,13 @@
     ]
   },
   "hacienda": {
-    "fecha": "04/12/2026",
-    "fuente": "Mercado Agroganadero de Cañuelas, rueda del 04/12 – INMAG e índice general (vía La Nación); novillito, vaquillona y vaca: promedios definitivos (vía Radio Rafaela)",
+    "fecha": "09/12/2026",
+    "fuente": "Mercado Agroganadero de Cañuelas: INMAG e índice general de la rueda del 09/12 (vía La Nación). Novillito, vaquillona y vaca: promedios definitivos de la rueda del 04/12 (vía Radio Rafaela), porque los del 09/12 solo se difundieron como provisorios",
     "categorias": [
       {
         "id": "novillo",
         "nombre": "Novillo (INMAG)",
-        "ars_kg": 3837.45
+        "ars_kg": 3806.14
       },
       {
         "id": "novillito",
@@ -235,7 +235,7 @@
         "ars_kg": 2654.42
       }
     ],
-    "indice_general": 3426.34
+    "indice_general": 3503.3
   },
   "chicago": {
     "fecha": "04/12/2026",
