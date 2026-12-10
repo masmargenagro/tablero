@@ -1,63 +1,63 @@
 {
-  "actualizado": "2026-12-09T21:41:00-03:00",
-  "actualizado_texto": "Miércoles 09/12/2026, 21:41 h",
+  "actualizado": "2026-12-10T14:41:00-03:00",
+  "actualizado_texto": "Jueves 10/12/2026, 14:41 h",
   "pizarra": {
-    "fecha": "04/12/2026",
-    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 04/12 (cac.bcr.com.ar; US$ con TC BNA divisa comprador 04/12 $1.612 informado por la Cámara). Sorgo: S/C, precio estimativo de la Cámara. Sin pizarra el 07/12 (día no laborable) ni el 08/12 (feriado); la del 09/12 no figuraba publicada al cierre de esta actualización",
-    "tc_divisa_bna_comprador": 1612.0,
+    "fecha": "09/12/2026",
+    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 09/12 (cac.bcr.com.ar; US$ con TC BNA divisa comprador 09/12 $1.616 informado por la Cámara). Precio anterior: pizarra del 04/12 (sin pizarra el 07/12 ni el 08/12). Sorgo: se mantiene la marca de precio estimativo de la Cámara (US$ 185 sin cambios); no se pudo verificar en la tabla de BCR si figuró S/C",
+    "tc_divisa_bna_comprador": 1616.0,
     "granos": [
       {
         "id": "soja",
         "nombre": "Soja",
         "ars": 575000,
-        "usd": 356.7,
+        "usd": 355.82,
         "ars_ant": 575000,
         "estimado": false
       },
       {
         "id": "maiz",
         "nombre": "Maíz",
-        "ars": 290000,
-        "usd": 179.9,
-        "ars_ant": 288000,
+        "ars": 290880,
+        "usd": 180.0,
+        "ars_ant": 290000,
         "estimado": false
       },
       {
         "id": "trigo",
         "nombre": "Trigo",
-        "ars": 322400,
-        "usd": 200.0,
-        "ars_ant": 318600,
+        "ars": 326430,
+        "usd": 202.0,
+        "ars_ant": 322400,
         "estimado": false
       },
       {
         "id": "girasol",
         "nombre": "Girasol",
-        "ars": 693160,
-        "usd": 430.0,
-        "ars_ant": 716000,
+        "ars": 646400,
+        "usd": 400.0,
+        "ars_ant": 693160,
         "estimado": false
       },
       {
         "id": "sorgo",
         "nombre": "Sorgo",
-        "ars": 298220,
+        "ars": 298960,
         "usd": 185.0,
-        "ars_ant": 297670,
+        "ars_ant": 298220,
         "estimado": true
       }
     ]
   },
   "dolar": {
     "fecha": "09/12/2026",
-    "fuente": "BNA billete, mayorista, MEP y blue: cierres del 09/12 (Ámbito; BNA y MEP coinciden con El Litoral). Divisa BNA: comprador/vendedor del 04/12 (último dato confirmado; comprador $1.612 informado por la Cámara Arbitral)",
+    "fuente": "BNA billete, mayorista, MEP y blue: cierres del 09/12 (Ámbito; BNA, mayorista y blue coinciden con AFA/Dolarapi). Divisa BNA: comprador del 09/12 ($1.616) informado por la Cámara Arbitral; vendedor sin dato confirmado",
     "cotizaciones": [
       {
         "id": "divisa",
         "nombre": "Divisa BNA",
-        "compra": 1612.0,
-        "venta": 1621.0,
-        "fecha": "04/12/2026"
+        "compra": 1616.0,
+        "venta": null,
+        "fecha": "09/12/2026"
       },
       {
         "id": "bna",
