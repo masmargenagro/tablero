@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-11T14:41:00-03:00",
-  "actualizado_texto": "Viernes 11/12/2026, 14:41 h",
+  "actualizado": "2026-12-11T21:41:00-03:00",
+  "actualizado_texto": "Viernes 11/12/2026, 21:41 h",
   "pizarra": {
     "fecha": "10/12/2026",
     "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 10/12 (cac.bcr.com.ar; US$ con TC BNA divisa comprador 10/12 $1.619 informado por la Cámara; coincide con Radio Rafaela). Precio anterior: pizarra del 09/12 (tabla de Cotizaciones Locales de BCR). Ningún precio figura como estimativo en la pizarra publicada",
@@ -49,15 +49,15 @@
     ]
   },
   "dolar": {
-    "fecha": "10/12/2026",
-    "fuente": "BNA billete, mayorista, MEP y blue: cierres del 10/12 (Ámbito; BNA coincide con El Litoral). Divisa BNA: comprador del 10/12 ($1.619) informado por la Cámara Arbitral en la pizarra del 10/12; vendedor sin dato confirmado",
+    "fecha": "11/12/2026",
+    "fuente": "BNA billete, mayorista, MEP y blue: cierres del 11/12 (Ámbito; BNA y blue coinciden con El Litoral; mayorista coincide con A3500 $1.629,14 informada por Ruralnet). Divisa BNA 11/12: comprador $1.620 / vendedor $1.629 (Ruralnet, cotización BNA del 11/12)",
     "cotizaciones": [
       {
         "id": "divisa",
         "nombre": "Divisa BNA",
-        "compra": 1619.0,
-        "venta": null,
-        "fecha": "10/12/2026"
+        "compra": 1620.0,
+        "venta": 1629.0,
+        "fecha": "11/12/2026"
       },
       {
         "id": "bna",
@@ -69,19 +69,19 @@
         "id": "mayorista",
         "nombre": "Mayorista",
         "compra": null,
-        "venta": 1628.0
+        "venta": 1629.0
       },
       {
         "id": "mep",
         "nombre": "MEP",
         "compra": null,
-        "venta": 1656.73
+        "venta": 1660.82
       },
       {
         "id": "blue",
         "nombre": "Blue",
-        "compra": 1650.0,
-        "venta": 1670.0
+        "compra": 1660.0,
+        "venta": 1680.0
       }
     ]
   },
