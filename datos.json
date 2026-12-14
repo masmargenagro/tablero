@@ -108,7 +108,7 @@
   },
   "futuros_cosecha": {
     "fecha": "09/12/2026",
-    "fuente": "Soja: A3 Mercados, cierre del 09/12/2026 (Informe Diario del Mercado de Granos, MAGyP). Maíz y trigo: se mantienen los ajustes del 30/11/2026 (vía AFA) por falta de dato confirmado posterior",
+    "fuente": "Soja: A3 Mercados, cierre del 09/12/2026 (Informe Diario del Mercado de Granos, MAGyP). Maíz y trigo: se mantienen los ajustes del 30/11/2026 (vía AFA) por falta de dato confirmado posterior. Corrección: trigo diciembre 2026 pasa de 194,9 (dato atrasado) a 210,1 (A3, 10/12, informado por BCR)",
     "contratos": [
       {
         "id": "soja",
@@ -177,7 +177,7 @@
         "id": "trigo",
         "grano": "Trigo",
         "posicion": "Diciembre 2026",
-        "usd": 194.9,
+        "usd": 210.1,
         "pago_default": "2026-12-15"
       },
       {
