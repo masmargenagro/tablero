@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-14T21:41:00-03:00",
-  "actualizado_texto": "Lunes 14/12/2026, 21:41 h",
+  "actualizado": "2026-12-15T14:41:00-03:00",
+  "actualizado_texto": "Martes 15/12/2026, 14:41 h",
   "pizarra": {
-    "fecha": "11/12/2026",
-    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 11/12 (cac.bcr.com.ar, publicada el 14/12 10:17 h; US$ con TC BNA divisa comprador 11/12 $1.620 informado por la Cámara; soja, trigo y maíz coinciden con BCR y Agrofy). Girasol y sorgo: S/C, precio estimativo de la Cámara. Precio anterior: pizarra del 10/12 (tabla de Cotizaciones Locales de BCR)",
+    "fecha": "14/12/2026",
+    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del lunes 14/12 (tabla de Cotizaciones Locales de BCR; soja, trigo y maíz coinciden con bcr.com.ar/es/mercados, Agrofy y Radio Rafaela). US$ con TC BNA divisa comprador 14/12 $1.620 (BNA). Girasol: S/C, precio estimativo de la Cámara $623.700 (US$385) según Radio Rafaela. Sorgo: S/C el 14/12 sin estimativo publicado; se mantiene el estimativo del 11/12. Precio anterior: pizarra del 11/12 (girasol: estimativo del 11/12)",
     "tc_divisa_bna_comprador": 1620.0,
     "granos": [
       {
         "id": "soja",
         "nombre": "Soja",
-        "ars": 570000,
-        "usd": 351.85,
+        "ars": 565000,
+        "usd": 348.77,
         "ars_ant": 570000,
         "estimado": false
       },
       {
         "id": "maiz",
         "nombre": "Maíz",
-        "ars": 291600,
-        "usd": 180.0,
-        "ars_ant": 292000,
+        "ars": 292000,
+        "usd": 180.25,
+        "ars_ant": 291600,
         "estimado": false
       },
       {
         "id": "trigo",
         "nombre": "Trigo",
-        "ars": 336800,
-        "usd": 207.9,
-        "ars_ant": 331900,
+        "ars": 340200,
+        "usd": 210.0,
+        "ars_ant": 336800,
         "estimado": false
       },
       {
         "id": "girasol",
         "nombre": "Girasol",
-        "ars": 645000,
-        "usd": 398.15,
-        "ars_ant": 647600,
+        "ars": 623700,
+        "usd": 385.0,
+        "ars_ant": 645000,
         "estimado": true
       },
       {
@@ -86,119 +86,119 @@
     ]
   },
   "futuros_a3": {
-    "fecha": "11/12/2026",
-    "fuente": "A3 Mercados (ex Matba-Rofex), cotización del 11/12 informada por BCR (bloque Cotizaciones de bcr.com.ar)",
+    "fecha": "14/12/2026",
+    "fuente": "A3 Mercados (ex Matba-Rofex), cotización del 14/12 informada por BCR (bloque Cotizaciones de bcr.com.ar)",
     "contratos": [
       {
         "grano": "Soja",
         "posicion": "Ene 2027",
-        "usd": 352.8
+        "usd": 348.8
       },
       {
         "grano": "Maíz",
         "posicion": "Dic 2026",
-        "usd": 186.9
+        "usd": 185.8
       },
       {
         "grano": "Trigo",
         "posicion": "Dic 2026",
-        "usd": 210.8
+        "usd": 212.0
       }
     ]
   },
   "futuros_cosecha": {
-    "fecha": "11/12/2026",
-    "fuente": "A3 Mercados, ajustes del 11/12/2026 (AFA, tabla actualizada al 14/12; soja enero coincide con BCR 352,8)",
+    "fecha": "14/12/2026",
+    "fuente": "A3 Mercados, ajustes del 14/12/2026 (columna Ajuste de AFA Diario – Mercados en línea, leída el 15/12 13:12 h; soja enero y maíz diciembre coinciden con BCR; trigo diciembre 212,1 en AFA vs 212,0 en BCR)",
     "contratos": [
       {
         "id": "soja",
         "grano": "Soja",
         "posicion": "Enero 2027",
-        "usd": 352.8,
+        "usd": 348.8,
         "pago_default": "2027-01-15"
       },
       {
         "id": "soja",
         "grano": "Soja",
         "posicion": "Mayo 2027",
-        "usd": 337.5,
+        "usd": 335.1,
         "pago_default": "2027-05-15"
       },
       {
         "id": "soja",
         "grano": "Soja",
         "posicion": "Julio 2027",
-        "usd": 347.5,
+        "usd": 344.7,
         "pago_default": "2027-07-15"
       },
       {
         "id": "soja",
         "grano": "Soja",
         "posicion": "Septiembre 2027",
-        "usd": 353.0,
+        "usd": 349.9,
         "pago_default": "2027-09-15"
       },
       {
         "id": "soja",
         "grano": "Soja",
         "posicion": "Noviembre 2027",
-        "usd": 359.4,
+        "usd": 356.0,
         "pago_default": "2027-11-15"
       },
       {
         "id": "maiz",
         "grano": "Maíz",
         "posicion": "Abril 2027",
-        "usd": 185.7,
+        "usd": 184.4,
         "pago_default": "2027-04-15"
       },
       {
         "id": "maiz",
         "grano": "Maíz",
         "posicion": "Julio 2027",
-        "usd": 186.3,
+        "usd": 185.4,
         "pago_default": "2027-07-15"
       },
       {
         "id": "maiz",
         "grano": "Maíz",
         "posicion": "Septiembre 2027",
-        "usd": 190.5,
+        "usd": 190.0,
         "pago_default": "2027-09-15"
       },
       {
         "id": "maiz",
         "grano": "Maíz",
         "posicion": "Diciembre 2027",
-        "usd": 195.0,
+        "usd": 193.5,
         "pago_default": "2027-12-15"
       },
       {
         "id": "trigo",
         "grano": "Trigo",
         "posicion": "Diciembre 2026",
-        "usd": 210.5,
+        "usd": 212.1,
         "pago_default": "2026-12-15"
       },
       {
         "id": "trigo",
         "grano": "Trigo",
         "posicion": "Enero 2027",
-        "usd": 213.2,
+        "usd": 214.6,
         "pago_default": "2027-01-15"
       },
       {
         "id": "trigo",
         "grano": "Trigo",
         "posicion": "Marzo 2027",
-        "usd": 219.3,
+        "usd": 220.0,
         "pago_default": "2027-03-15"
       },
       {
         "id": "trigo",
         "grano": "Trigo",
         "posicion": "Julio 2027",
-        "usd": 227.2,
+        "usd": 227.0,
         "pago_default": "2027-07-15"
       },
       {
