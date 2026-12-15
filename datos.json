@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-14T14:41:00-03:00",
-  "actualizado_texto": "Lunes 14/12/2026, 14:41 h",
+  "actualizado": "2026-12-14T21:41:00-03:00",
+  "actualizado_texto": "Lunes 14/12/2026, 21:41 h",
   "pizarra": {
     "fecha": "11/12/2026",
     "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del 11/12 (cac.bcr.com.ar, publicada el 14/12 10:17 h; US$ con TC BNA divisa comprador 11/12 $1.620 informado por la Cámara; soja, trigo y maíz coinciden con BCR y Agrofy). Girasol y sorgo: S/C, precio estimativo de la Cámara. Precio anterior: pizarra del 10/12 (tabla de Cotizaciones Locales de BCR)",
@@ -49,15 +49,15 @@
     ]
   },
   "dolar": {
-    "fecha": "11/12/2026",
-    "fuente": "BNA billete, mayorista, MEP y blue: cierres del 11/12 (Ámbito; BNA y blue coinciden con El Litoral; mayorista coincide con A3500 $1.629,14 informada por Ruralnet). Divisa BNA 11/12: comprador $1.620 / vendedor $1.629 (Ruralnet, cotización BNA del 11/12)",
+    "fecha": "14/12/2026",
+    "fuente": "Cierres del lunes 14/12 (Ámbito; blue y MEP coinciden con El Litoral, MEP $1.666). Mayorista $1.629 (Ámbito; A3500 $1.629,4082 según Ruralnet citando BCR). Divisa BNA 14/12: comprador $1.620 / vendedor $1.629 (Ruralnet, cotización BNA del 14/12)",
     "cotizaciones": [
       {
         "id": "divisa",
         "nombre": "Divisa BNA",
         "compra": 1620.0,
         "venta": 1629.0,
-        "fecha": "11/12/2026"
+        "fecha": "14/12/2026"
       },
       {
         "id": "bna",
@@ -75,13 +75,13 @@
         "id": "mep",
         "nombre": "MEP",
         "compra": null,
-        "venta": 1660.82
+        "venta": 1666.33
       },
       {
         "id": "blue",
         "nombre": "Blue",
-        "compra": 1660.0,
-        "venta": 1680.0
+        "compra": 1680.0,
+        "venta": 1700.0
       }
     ]
   },
@@ -238,26 +238,26 @@
     "indice_general": 3511.12
   },
   "chicago": {
-    "fecha": "11/12/2026",
-    "fuente": "CBOT – cierre del 11/12 (US$/t; Yahoo Noticias/AP; soja coincide con Brownfield, 1.264,25 ¢/bu, −7,75 ¢). Variación respecto del cierre del 10/12",
+    "fecha": "14/12/2026",
+    "fuente": "CBOT – cierre del 14/12 (US$/t; settlements según Indexbox citando USDA; variaciones según Pro Farmer). Soja ene 1.254,00 ¢/bu (−10,25); maíz mar 445,00 ¢/bu (+1,00); trigo mar 556,50 ¢/bu (−3,75, mínimo de contrato). Maíz y trigo pasan a marzo 2027 por vencimiento de la posición diciembre (14/12). Variación respecto del cierre del 11/12",
     "contratos": [
       {
         "grano": "Soja",
         "posicion": "Ene 2027",
-        "usd": 464.54,
-        "var": -2.85
+        "usd": 460.77,
+        "var": -3.77
       },
       {
         "grano": "Maíz",
-        "posicion": "Dic 2026",
-        "usd": 168.2,
-        "var": -1.77
+        "posicion": "Mar 2027",
+        "usd": 175.19,
+        "var": 0.39
       },
       {
         "grano": "Trigo",
-        "posicion": "Dic 2026",
-        "usd": 196.49,
-        "var": -2.3
+        "posicion": "Mar 2027",
+        "usd": 204.48,
+        "var": -1.38
       }
     ]
   }
