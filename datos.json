@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-15T14:41:00-03:00",
-  "actualizado_texto": "Martes 15/12/2026, 14:41 h",
+  "actualizado": "2026-12-15T21:41:00-03:00",
+  "actualizado_texto": "Martes 15/12/2026, 21:41 h",
   "pizarra": {
     "fecha": "14/12/2026",
     "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del lunes 14/12 (tabla de Cotizaciones Locales de BCR; soja, trigo y maíz coinciden con bcr.com.ar/es/mercados, Agrofy y Radio Rafaela). US$ con TC BNA divisa comprador 14/12 $1.620 (BNA). Girasol: S/C, precio estimativo de la Cámara $623.700 (US$385) según Radio Rafaela. Sorgo: S/C el 14/12 sin estimativo publicado; se mantiene el estimativo del 11/12. Precio anterior: pizarra del 11/12 (girasol: estimativo del 11/12)",
@@ -49,8 +49,8 @@
     ]
   },
   "dolar": {
-    "fecha": "14/12/2026",
-    "fuente": "Cierres del lunes 14/12 (Ámbito; blue y MEP coinciden con El Litoral, MEP $1.666). Mayorista $1.629 (Ámbito; A3500 $1.629,4082 según Ruralnet citando BCR). Divisa BNA 14/12: comprador $1.620 / vendedor $1.629 (Ruralnet, cotización BNA del 14/12)",
+    "fecha": "15/12/2026",
+    "fuente": "Cierres del martes 15/12 (Ámbito, 16:12 h): BNA $1.600/$1.650, mayorista $1.625, MEP $1.661,23, blue $1.685/$1.705 (blue coincide con El Litoral). Divisa BNA: sin dato publicado del 15/12; se mantiene comprador $1.620 / vendedor $1.629 del 14/12 (Ruralnet, cotización BNA del 14/12), que es el usado por la Cámara en la pizarra vigente",
     "cotizaciones": [
       {
         "id": "divisa",
@@ -62,26 +62,26 @@
       {
         "id": "bna",
         "nombre": "Oficial BNA",
-        "compra": 1605.0,
-        "venta": 1655.0
+        "compra": 1600.0,
+        "venta": 1650.0
       },
       {
         "id": "mayorista",
         "nombre": "Mayorista",
         "compra": null,
-        "venta": 1629.0
+        "venta": 1625.0
       },
       {
         "id": "mep",
         "nombre": "MEP",
         "compra": null,
-        "venta": 1666.33
+        "venta": 1661.23
       },
       {
         "id": "blue",
         "nombre": "Blue",
-        "compra": 1680.0,
-        "venta": 1700.0
+        "compra": 1685.0,
+        "venta": 1705.0
       }
     ]
   },
