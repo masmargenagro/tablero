@@ -1,41 +1,41 @@
 {
-  "actualizado": "2026-12-16T21:41:00-03:00",
-  "actualizado_texto": "Miércoles 16/12/2026, 21:41 h",
+  "actualizado": "2026-12-17T14:41:00-03:00",
+  "actualizado_texto": "Jueves 17/12/2026, 14:41 h",
   "pizarra": {
-    "fecha": "15/12/2026",
-    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del martes 15/12 (Precios Pizarra de cac.bcr.com.ar, publicada 16/12 10:12 h; soja, trigo y maíz coinciden con la tabla de Cotizaciones Locales de BCR y con Radio Rafaela). US$ publicados por la Cámara con TC BNA divisa comprador 15/12 $1.616. Girasol y sorgo: S/C, precios estimativos de la Cámara $622.160 (US$385) y $298.960 (US$185). Precio anterior: pizarra del 14/12 (girasol: estimativo del 14/12 $623.700; sorgo: estimativo $299.700 informado por Red Panorama para la pizarra de 14/12)",
-    "tc_divisa_bna_comprador": 1616.0,
+    "fecha": "16/12/2026",
+    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del miércoles 16/12 (tabla de Cotizaciones Locales de BCR: soja $555.000, trigo $330.000, maíz $290.000; girasol y sorgo S/C). US$ publicados para la pizarra del 16/12 (Radio Rafaela, 17/12): soja US$344,93, maíz US$180,24, trigo US$205,10, girasol estimativo $619.465 (US$385), que implican TC BNA divisa comprador $1.609. Sorgo: sin estimativo publicado para el 16/12; se mantiene el estimativo de la Cámara del 15/12 ($298.960, US$185). Precio anterior: pizarra del 15/12 (girasol: estimativo del 15/12 $622.160)",
+    "tc_divisa_bna_comprador": 1609.0,
     "granos": [
       {
         "id": "soja",
         "nombre": "Soja",
-        "ars": 560000,
-        "usd": 346.53,
-        "ars_ant": 565000,
+        "ars": 555000,
+        "usd": 344.93,
+        "ars_ant": 560000,
         "estimado": false
       },
       {
         "id": "maiz",
         "nombre": "Maíz",
-        "ars": 291700,
-        "usd": 180.51,
-        "ars_ant": 292000,
+        "ars": 290000,
+        "usd": 180.24,
+        "ars_ant": 291700,
         "estimado": false
       },
       {
         "id": "trigo",
         "nombre": "Trigo",
-        "ars": 339360,
-        "usd": 210.0,
-        "ars_ant": 340200,
+        "ars": 330000,
+        "usd": 205.1,
+        "ars_ant": 339360,
         "estimado": false
       },
       {
         "id": "girasol",
         "nombre": "Girasol",
-        "ars": 622160,
+        "ars": 619465,
         "usd": 385.0,
-        "ars_ant": 623700,
+        "ars_ant": 622160,
         "estimado": true
       },
       {
@@ -50,14 +50,14 @@
   },
   "dolar": {
     "fecha": "16/12/2026",
-    "fuente": "Cierres del miércoles 16/12 (Ámbito, 16:16 h): BNA $1.595/$1.645, mayorista $1.618, MEP $1.653,97, blue $1.680/$1.700 (blue y mayorista confirmados en la nota de cierre del blue de Ámbito). Divisa BNA: comprador $1.616 del 15/12 informado por la Cámara Arbitral de Rosario en la pizarra más reciente (vendedor no publicado; divisa del 16/12 no disponible)",
+    "fuente": "Cierres del miércoles 16/12 (Ámbito): BNA $1.595/$1.645, mayorista $1.618, MEP $1.653,97, blue $1.680/$1.700. Divisa BNA: comprador $1.609 del 16/12, implícito en los US$ publicados para la pizarra de la Cámara Arbitral de Rosario (vendedor no publicado). Cierres del 17/12 aún no disponibles a las 14:41 h",
     "cotizaciones": [
       {
         "id": "divisa",
         "nombre": "Divisa BNA",
-        "compra": 1616.0,
+        "compra": 1609.0,
         "venta": null,
-        "fecha": "15/12/2026"
+        "fecha": "16/12/2026"
       },
       {
         "id": "bna",
@@ -211,53 +211,53 @@
     ]
   },
   "hacienda": {
-    "fecha": "11/12/2026",
-    "fuente": "Mercado Agroganadero de Cañuelas, rueda del viernes 11/12. Novillito, vaquillona y vaca: promedios definitivos (Radio Rafaela). Novillo: INMAG $3.881,955 e índice general (IGMAG) $3.511,116 del 11/12 (La Nación, que cita al MAG; el novillo promedio informado por Radio Rafaela es $3.882,41)",
+    "fecha": "16/12/2026",
+    "fuente": "Mercado Agroganadero de Cañuelas, rueda del miércoles 16/12. Promedios por categoría ($/kg vivo) según Ruralnet y Radio Rafaela (coinciden): novillo $3.755,34, novillito $4.241,69, vaquillona $4.107,13, vaca $2.675,27. Índice Novillo (INMAG) $3.755,341 e Índice General (IGMAG) $3.512,444 según La Nación, que cita al MAG",
     "categorias": [
       {
         "id": "novillo",
         "nombre": "Novillo (INMAG)",
-        "ars_kg": 3881.96
+        "ars_kg": 3755.34
       },
       {
         "id": "novillito",
         "nombre": "Novillito",
-        "ars_kg": 4288.09
+        "ars_kg": 4241.69
       },
       {
         "id": "vaquillona",
         "nombre": "Vaquillona",
-        "ars_kg": 3966.06
+        "ars_kg": 4107.13
       },
       {
         "id": "vaca",
         "nombre": "Vaca",
-        "ars_kg": 2674.7
+        "ars_kg": 2675.27
       }
     ],
-    "indice_general": 3511.12
+    "indice_general": 3512.44
   },
   "chicago": {
-    "fecha": "15/12/2026",
-    "fuente": "CBOT – cierre del 15/12 (US$/t; settlements según Brownfield Ag News e IndexBox citando USDA; variaciones según Brownfield). Soja ene 1.240,50 ¢/bu (−13,50); maíz mar 443,75 ¢/bu (−1,25); trigo mar 562,75 ¢/bu (+6,25). Variación respecto del cierre del 14/12",
+    "fecha": "16/12/2026",
+    "fuente": "CBOT – cierre del 16/12 (US$/t; precios de cierre según Pro Farmer 'After the Bell' del 16/12, consistentes con los settlements del 15/12 más la variación informada). Soja ene 1.242,00 ¢/bu (+1,50); maíz mar 437,75 ¢/bu (−6,00); trigo mar 546,25 ¢/bu (−16,50). Variación respecto del cierre del 15/12",
     "contratos": [
       {
         "grano": "Soja",
         "posicion": "Ene 2027",
-        "usd": 455.81,
-        "var": -4.96
+        "usd": 456.36,
+        "var": 0.55
       },
       {
         "grano": "Maíz",
         "posicion": "Mar 2027",
-        "usd": 174.7,
-        "var": -0.49
+        "usd": 172.33,
+        "var": -2.36
       },
       {
         "grano": "Trigo",
         "posicion": "Mar 2027",
-        "usd": 206.78,
-        "var": 2.3
+        "usd": 200.71,
+        "var": -6.06
       }
     ]
   }
