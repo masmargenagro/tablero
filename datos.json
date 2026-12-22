@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-21T14:41:00-03:00",
-  "actualizado_texto": "Lunes 21/12/2026, 14:41 h",
+  "actualizado": "2026-12-21T21:41:00-03:00",
+  "actualizado_texto": "Lunes 21/12/2026, 21:41 h",
   "pizarra": {
     "fecha": "18/12/2026",
-    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del viernes 18/12: bloque 'Cotizaciones' de bcr.com.ar/es/mercados (Cámara Rosario 18/12: soja $570.000, trigo $323.000, maíz $290.700), coincidente con el título de Cadena Laser del 18/12 (soja $570.000, maíz $290.700). US$/t calculado con el dólar divisa BNA comprador del 18/12 ($1.615, Banco Nación vía Ruralnet); no se pudo leer el US$ publicado por la Cámara. Girasol y sorgo figuran S/C el 18/12 y no se halló estimativo de la Cámara para esa fecha: se mantienen el estimativo de girasol del 17/12 ($619.850, US$385) y el de sorgo del 15/12 ($298.960, US$185). Precio anterior: pizarra del 17/12. La tabla de cotizaciones locales de BCR y la nota de Cadena Laser no pudieron leerse directamente en esta corrida. Pizarra del 21/12 aún no publicada a las 14:41.",
+    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del viernes 18/12 según la página oficial 'Precios Pizarra del día 18/12/2026' de la Cámara (cac.bcr.com.ar): trigo $323.000 (US$200), maíz $290.700 (US$180), soja $570.000 (US$352,94), girasol S/C con estimativo $613.700 (US$380) y sorgo S/C con estimativo $298.775 (US$185); dólar BNA divisa comprador del 18/12 $1.615. Coincide con la tabla de cotizaciones locales de BCR y con Agrofy (fijación 18/12). Corrección de esta corrida: girasol y sorgo pasan a los estimativos de la Cámara del 18/12 (antes se mostraban los del 17/12 y 15/12). Precio anterior: pizarra del 17/12 (sorgo sin dato del 17/12). Pizarra del 21/12 no hallada publicada a las 21:41 en BCR, la Cámara ni medios.",
     "tc_divisa_bna_comprador": 1615.0,
     "granos": [
       {
@@ -33,24 +33,24 @@
       {
         "id": "girasol",
         "nombre": "Girasol",
-        "ars": 619850,
-        "usd": 385.0,
-        "ars_ant": 619465,
+        "ars": 613700,
+        "usd": 380.0,
+        "ars_ant": 619850,
         "estimado": true
       },
       {
         "id": "sorgo",
         "nombre": "Sorgo",
-        "ars": 298960,
+        "ars": 298775,
         "usd": 185.0,
-        "ars_ant": 299700,
+        "ars_ant": null,
         "estimado": true
       }
     ]
   },
   "dolar": {
-    "fecha": "18/12/2026",
-    "fuente": "Cierres del viernes 18/12 (Ámbito, 'Dólar hoy: a cuánto cerró este viernes 18 de diciembre' y nota del blue): BNA $1.600/$1.650, mayorista $1.625, MEP $1.656,48, blue $1.670/$1.690. Divisa BNA 18/12: $1.615 comprador / $1.624 vendedor según tipo de cambio del Banco Nación informado por Ruralnet (18/12), coherente con la divisa del 17/12 ($1.610/$1.619, AFA Diario). La pizarra de la Cámara publicada sigue siendo la del 17/12 (TC $1.610). Corrida 21/12 14:41: sin cierres nuevos (rueda del lunes 21/12 en curso); se mantienen los cierres del 18/12",
+    "fecha": "21/12/2026",
+    "fuente": "Cierres del lunes 21/12 (Ámbito, 'Dólar hoy: a cuánto cerró este lunes 21 de diciembre' y nota del blue; El Litoral coincide en BNA): BNA $1.605/$1.655, mayorista $1.628, MEP $1.664,90, blue $1.695/$1.705. Divisa BNA: no se halló el dato del 21/12; se mantiene la del 18/12 ($1.615 comprador, informado por la Cámara Arbitral; $1.624 vendedor según Banco Nación vía Ruralnet)",
     "cotizaciones": [
       {
         "id": "divisa",
@@ -62,32 +62,32 @@
       {
         "id": "bna",
         "nombre": "Oficial BNA",
-        "compra": 1600.0,
-        "venta": 1650.0
+        "compra": 1605.0,
+        "venta": 1655.0
       },
       {
         "id": "mayorista",
         "nombre": "Mayorista",
         "compra": null,
-        "venta": 1625.0
+        "venta": 1628.0
       },
       {
         "id": "mep",
         "nombre": "MEP",
         "compra": null,
-        "venta": 1656.48
+        "venta": 1664.9
       },
       {
         "id": "blue",
         "nombre": "Blue",
-        "compra": 1670.0,
-        "venta": 1690.0
+        "compra": 1695.0,
+        "venta": 1705.0
       }
     ]
   },
   "futuros_a3": {
     "fecha": "18/12/2026",
-    "fuente": "A3 Mercados (Matba-Rofex), cotizaciones del 18/12 informadas en el bloque 'Cotizaciones' de bcr.com.ar/es/mercados: soja ROS Ene '27 US$347,5; maíz ROS Dic '26 US$182,0; trigo ROS Dic '26 US$207,0 (sin variación respecto del 17/12)",
+    "fuente": "A3 Mercados (Matba-Rofex), cotizaciones del 18/12 informadas en el bloque 'Cotizaciones' de bcr.com.ar/es/mercados: soja ROS Ene '27 US$347,5; maíz ROS Dic '26 US$182,0; trigo ROS Dic '26 US$207,0 (sin variación respecto del 17/12). Corrida 21/12 21:41: no se hallaron cotizaciones A3 del 21/12; se mantienen las del 18/12",
     "contratos": [
       {
         "grano": "Soja",
@@ -108,7 +108,7 @@
   },
   "futuros_cosecha": {
     "fecha": "17/12/2026",
-    "fuente": "A3 Mercados, ajustes del 17/12/2026 (columna Ajuste de AFA Diario – Mercados en línea, actualizada 17/12 17:12 h). Corrida 21/12: no se hallaron ajustes del 18/12 para todas las posiciones; se mantienen los del 17/12",
+    "fuente": "A3 Mercados, ajustes del 17/12/2026 (columna Ajuste de AFA Diario – Mercados en línea, actualizada 17/12 17:12 h). Corrida 21/12 21:41: no se hallaron ajustes del 18/12 ni del 21/12 para las posiciones; se mantienen los del 17/12",
     "contratos": [
       {
         "id": "soja",
@@ -212,7 +212,7 @@
   },
   "hacienda": {
     "fecha": "18/12/2026",
-    "fuente": "Mercado Agroganadero de Cañuelas, rueda del viernes 18/12. Promedios por categoría ($/kg vivo) según Ruralnet, que cita la planilla de precios definitivos del MAG (14:39 h): novillos $3.846,78, novillitos $4.199,73, vaquillonas $4.028,74, vacas $2.508,90, total $3.574,78. Índice Novillo (INMAG) $3.846,780 e Índice General (IGMAG) $3.574,781 según La Nación, que cita al MAG (coinciden). Ruralnet advierte que la planilla tenía dos ítems 'a confirmar' (vaquillonas 391-430 kg máx. y MEJ regulares)",
+    "fuente": "Mercado Agroganadero de Cañuelas, rueda del viernes 18/12. Promedios por categoría ($/kg vivo) según Ruralnet, que cita la planilla de precios definitivos del MAG (14:39 h): novillos $3.846,78, novillitos $4.199,73, vaquillonas $4.028,74, vacas $2.508,90, total $3.574,78. Índice Novillo (INMAG) $3.846,780 e Índice General (IGMAG) $3.574,781 según La Nación, que cita al MAG (coinciden). Ruralnet advierte que la planilla tenía dos ítems 'a confirmar' (vaquillonas 391-430 kg máx. y MEJ regulares). Corrida 21/12 21:41: la rueda del lunes 21/12 fue mínima (109 cabezas, sin vacas ni toros) y no se publicaron INMAG/IGMAG en las fuentes consultadas; el propio informe advierte baja representatividad. Se mantienen los valores del 18/12",
     "categorias": [
       {
         "id": "novillo",
@@ -238,26 +238,26 @@
     "indice_general": 3574.78
   },
   "chicago": {
-    "fecha": "18/12/2026",
-    "fuente": "CBOT – cierre del 18/12 (US$/t), tabla de BCR 'Precios de cierre y variaciones respecto al día anterior en U$S/TN 18/12/2026' reproducida por Ruralnet. Variaciones tal como las publica la tabla; no concilian exactamente con los cierres del 17/12 publicados en la misma fuente (soja +4,31, maíz -0,10, trigo -0,73 por diferencia de cierres). Corrida 21/12 14:41: rueda del lunes en curso; se mantiene el cierre del 18/12",
+    "fecha": "21/12/2026",
+    "fuente": "CBOT – rueda del lunes 21/12 (US$/t), según medios que citan las cotizaciones de cierre: soja enero 2027 US$475,92 (+8,82) (Canal de las Noticias, 18:26 h); maíz marzo 2027 US$176,67 (+2,95) y trigo Chicago marzo 2027 US$204,85 (+2,57) (Agrolatam). Variaciones concilian con los cierres del 18/12 y con los porcentajes de cierre informados por Agrofy (soja +1,8%, maíz +1,6%, trigo +1,2%). No se pudo leer la tabla oficial de cierre de BCR del 21/12",
     "contratos": [
       {
         "grano": "Soja",
         "posicion": "Ene 2027",
-        "usd": 467.11,
-        "var": 4.59
+        "usd": 475.92,
+        "var": 8.82
       },
       {
         "grano": "Maíz",
         "posicion": "Mar 2027",
-        "usd": 173.71,
-        "var": 0.2
+        "usd": 176.67,
+        "var": 2.95
       },
       {
         "grano": "Trigo",
         "posicion": "Mar 2027",
-        "usd": 202.28,
-        "var": -0.28
+        "usd": 204.85,
+        "var": 2.57
       }
     ]
   }
