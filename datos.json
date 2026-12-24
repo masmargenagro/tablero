@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-23T14:41:00-03:00",
-  "actualizado_texto": "Miércoles 23/12/2026, 14:41 h",
+  "actualizado": "2026-12-23T21:41:00-03:00",
+  "actualizado_texto": "Miércoles 23/12/2026, 21:41 h",
   "pizarra": {
     "fecha": "22/12/2026",
-    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del martes 22/12/2026 según Radio Rafaela ('El Mercado Agroganadero de Cañuelas recibió 553 cabezas y la soja cotizó a 577.000 pesos por tonelada', 23/12, que cita los valores de la Cámara Arbitral): soja $577.000 (US$356,39) y trigo $331.895 (US$205) con cotización de pizarra; maíz estimativo $291.400 (US$179,99) y girasol estimativo $600.000 (US$370,60), sin cotización oficial de pizarra. Cadena Láser ('la soja cotizó a $577.000 y el trigo a $331.895', 22/12) coincide en soja y trigo (titular; la nota no se pudo leer completa). Dólar divisa BNA comprador implícito $1.619 (coincide con el BNA divisa comprador del 22/12). Sorgo: no se halló valor de la Cámara para el 22/12; se mantiene el estimativo del 21/12 ($299.515, US$185) con su anterior (estimativo del 18/12, $298.775). Precio anterior del resto: pizarra/estimativo del 21/12. En esta corrida no se pudieron leer la tabla de Cotizaciones Locales ni el bloque de cotizaciones de bcr.com.ar (acceso no disponible), por lo que no se pudo contrastar el estado S/C de maíz y girasol en la tabla oficial.",
+    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, pizarra del martes 22/12/2026 según Radio Rafaela ('El Mercado Agroganadero de Cañuelas recibió 553 cabezas y la soja cotizó a 577.000 pesos por tonelada', 23/12, que cita los valores de la Cámara Arbitral): soja $577.000 (US$356,39) y trigo $331.895 (US$205) con cotización de pizarra; maíz estimativo $291.400 (US$179,99) y girasol estimativo $600.000 (US$370,60), sin cotización oficial de pizarra. Cadena Láser ('la soja cotizó a $577.000 y el trigo a $331.895', 22/12) coincide en soja y trigo (titular; la nota no se pudo leer completa). Dólar divisa BNA comprador implícito $1.619 (coincide con el BNA divisa comprador del 22/12). Sorgo: no se halló valor de la Cámara para el 22/12; se mantiene el estimativo del 21/12 ($299.515, US$185) con su anterior (estimativo del 18/12, $298.775). Precio anterior del resto: pizarra/estimativo del 21/12. En esta corrida no se pudieron leer la tabla de Cotizaciones Locales ni el bloque de cotizaciones de bcr.com.ar (acceso no disponible), por lo que no se pudo contrastar el estado S/C de maíz y girasol en la tabla oficial. Corrida 23/12 21:41: la pizarra del 23/12 aún no estaba publicada en fuentes legibles (AgroView indica 'Último dato publicado: mar 22/12'; Red Panorama '23 12 2026' repite los valores del 22/12; Agrofy 23/12 informa ofertas de compradores, no pizarra). bcr.com.ar y cadenalaser.com no accesibles en esta corrida. Se mantiene la pizarra del 22/12.",
     "tc_divisa_bna_comprador": 1619.0,
     "granos": [
       {
@@ -49,15 +49,15 @@
     ]
   },
   "dolar": {
-    "fecha": "22/12/2026",
-    "fuente": "Cierres del martes 22/12 (Ámbito, 'Dólar hoy: a cuánto cerró este martes 22 de diciembre' y nota del blue; El Litoral coincide en BNA y blue): BNA $1.605/$1.655, mayorista $1.628, MEP $1.664,97 (Ámbito; El Litoral informa venta $1.665,15), blue $1.685/$1.705. Divisa BNA comprador $1.619 / vendedor $1.628 del 22/12 según Ruralnet (cotización Banco Nación divisa; BCRA Com. A3500 $1.627,7070). Corrida 23/12 14:41: aún no hay cierres del 23/12; se mantienen los del 22/12.",
+    "fecha": "23/12/2026",
+    "fuente": "Cierres del miércoles 23/12 (Ámbito, 'Dólar hoy: a cuánto cerró este miércoles 23 de diciembre' y nota del blue): BNA $1.605/$1.655 (El Litoral coincide), mayorista $1.629, MEP $1.661,72 (El Litoral informa venta $1.663,46), blue $1.685/$1.705 (El Litoral: $1.680/$1.700). Divisa BNA comprador $1.620 / vendedor $1.629 del 23/12 según Ruralnet (cotización Banco Nación; BCRA Com. A3500 $1.629,2208).",
     "cotizaciones": [
       {
         "id": "divisa",
         "nombre": "Divisa BNA",
-        "compra": 1619.0,
-        "venta": 1628.0,
-        "fecha": "22/12/2026"
+        "compra": 1620.0,
+        "venta": 1629.0,
+        "fecha": "23/12/2026"
       },
       {
         "id": "bna",
@@ -69,13 +69,13 @@
         "id": "mayorista",
         "nombre": "Mayorista",
         "compra": null,
-        "venta": 1628.0
+        "venta": 1629.0
       },
       {
         "id": "mep",
         "nombre": "MEP",
         "compra": null,
-        "venta": 1664.97
+        "venta": 1661.72
       },
       {
         "id": "blue",
@@ -87,7 +87,7 @@
   },
   "futuros_a3": {
     "fecha": "18/12/2026",
-    "fuente": "A3 Mercados (Matba-Rofex), cotizaciones del 18/12 informadas en el bloque 'Cotizaciones' de bcr.com.ar/es/mercados: soja ROS Ene '27 US$347,5; maíz ROS Dic '26 US$182,0; trigo ROS Dic '26 US$207,0 (sin variación respecto del 17/12). Corrida 21/12 21:41: no se hallaron cotizaciones A3 del 21/12; se mantienen las del 18/12. Corrida 22/12 14:41: tampoco se hallaron cotizaciones A3 del 21/12 en fuentes legibles; se mantienen las del 18/12. Corrida 22/12 21:41: sin cotizaciones A3 del 21/12 ni del 22/12 en fuentes legibles; se mantienen las del 18/12. Corrida 23/12 14:41: sin cotizaciones A3 del 21/12 ni del 22/12 atribuidas a A3 en fuentes legibles (bcr.com.ar no accesible en esta corrida); se mantienen las del 18/12",
+    "fuente": "A3 Mercados (Matba-Rofex), cotizaciones del 18/12 informadas en el bloque 'Cotizaciones' de bcr.com.ar/es/mercados: soja ROS Ene '27 US$347,5; maíz ROS Dic '26 US$182,0; trigo ROS Dic '26 US$207,0 (sin variación respecto del 17/12). Corrida 21/12 21:41: no se hallaron cotizaciones A3 del 21/12; se mantienen las del 18/12. Corrida 22/12 14:41: tampoco se hallaron cotizaciones A3 del 21/12 en fuentes legibles; se mantienen las del 18/12. Corrida 22/12 21:41: sin cotizaciones A3 del 21/12 ni del 22/12 en fuentes legibles; se mantienen las del 18/12. Corrida 23/12 14:41: sin cotizaciones A3 del 21/12 ni del 22/12 atribuidas a A3 en fuentes legibles (bcr.com.ar no accesible en esta corrida); se mantienen las del 18/12. Corrida 23/12 21:41: sin cotizaciones A3 posteriores al 18/12 en fuentes legibles (bcr.com.ar no accesible); se mantienen las del 18/12",
     "contratos": [
       {
         "grano": "Soja",
@@ -108,7 +108,7 @@
   },
   "futuros_cosecha": {
     "fecha": "17/12/2026",
-    "fuente": "A3 Mercados, ajustes del 17/12/2026 (columna Ajuste de AFA Diario – Mercados en línea, actualizada 17/12 17:12 h). Corrida 21/12 21:41: no se hallaron ajustes del 18/12 ni del 21/12 para las posiciones; se mantienen los del 17/12. Corrida 22/12 14:41: sin ajustes posteriores al 17/12 en fuentes legibles (AFA Diario sigue actualizado al 17/12). Corrida 22/12 21:41: sin ajustes posteriores al 17/12 en fuentes legibles. Corrida 23/12 14:41: sin ajustes A3 posteriores al 17/12 en fuentes legibles; se mantienen los del 17/12",
+    "fuente": "A3 Mercados, ajustes del 17/12/2026 (columna Ajuste de AFA Diario – Mercados en línea, actualizada 17/12 17:12 h). Corrida 21/12 21:41: no se hallaron ajustes del 18/12 ni del 21/12 para las posiciones; se mantienen los del 17/12. Corrida 22/12 14:41: sin ajustes posteriores al 17/12 en fuentes legibles (AFA Diario sigue actualizado al 17/12). Corrida 22/12 21:41: sin ajustes posteriores al 17/12 en fuentes legibles. Corrida 23/12 14:41: sin ajustes A3 posteriores al 17/12 en fuentes legibles; se mantienen los del 17/12. Corrida 23/12 21:41: AFA Diario sigue con ajustes del 17/12 (actualizado 17/12 17:12); se mantienen",
     "contratos": [
       {
         "id": "soja",
@@ -211,53 +211,53 @@
     ]
   },
   "hacienda": {
-    "fecha": "18/12/2026",
-    "fuente": "Mercado Agroganadero de Cañuelas, rueda del viernes 18/12. Promedios por categoría ($/kg vivo) según Ruralnet, que cita la planilla de precios definitivos del MAG (14:39 h): novillos $3.846,78, novillitos $4.199,73, vaquillonas $4.028,74, vacas $2.508,90, total $3.574,78. Índice Novillo (INMAG) $3.846,780 e Índice General (IGMAG) $3.574,781 según La Nación, que cita al MAG (coinciden). Ruralnet advierte que la planilla tenía dos ítems 'a confirmar' (vaquillonas 391-430 kg máx. y MEJ regulares). Corrida 21/12 21:41: la rueda del lunes 21/12 fue mínima (109 cabezas, sin vacas ni toros) y no se publicaron INMAG/IGMAG en las fuentes consultadas; el propio informe advierte baja representatividad. Se mantienen los valores del 18/12. Corrida 22/12 14:41: la rueda del martes 22/12 (7.731 cabezas) solo tiene promedios provisorios (Radio Rafaela: novillo $3.965,10, novillito $4.346,25, vaquillona $4.062,55, vaca $2.515,83) y sin INMAG/IGMAG definitivos; se mantienen los valores del 18/12. Corrida 22/12 21:41: La Nación informa para la rueda del 22/12 Índice Novillo $3.963,319 e Índice General $3.746,005, pero no se hallaron los promedios definitivos por categoría (novillito, vaquillona, vaca); para no mezclar ruedas se mantiene el bloque completo del 18/12. Corrida 23/12 14:41: la rueda del miércoles 23/12 tuvo solo 553 cabezas (Radio Rafaela informa promedios definitivos: novillo $4.056,02, novillito $3.634,57, vaquillona $3.872,89, vaca $2.315,72, sin INMAG/IGMAG); por su baja representatividad y la falta de índices no se usa. Para la rueda del 22/12 siguen sin hallarse promedios definitivos por categoría (La Nación solo da INMAG $3.963,319 e IGMAG $3.746,005); se mantiene el bloque del 18/12",
+    "fecha": "22/12/2026",
+    "fuente": "Mercado Agroganadero de Cañuelas, rueda del martes 22/12 (7.848 vacunos según Ruralnet; La Nación informa 7.731 ingresados). Promedios por categoría ($/kg vivo) según Ruralnet, que cita la planilla de precios definitivos del MAG (15:05 h): novillos $3.963,32, novillitos $4.345,54, vaquillonas $4.062,51, vacas $2.518,43, total $3.745,97. Índice Novillo (INMAG) $3.963,319 e Índice General (IGMAG) $3.746,005 según La Nación, que cita al MAG. La rueda del miércoles 23/12 (553 cabezas, sin INMAG/IGMAG) no se usa por baja representatividad.",
     "categorias": [
       {
         "id": "novillo",
         "nombre": "Novillo (INMAG)",
-        "ars_kg": 3846.78
+        "ars_kg": 3963.32
       },
       {
         "id": "novillito",
         "nombre": "Novillito",
-        "ars_kg": 4199.73
+        "ars_kg": 4345.54
       },
       {
         "id": "vaquillona",
         "nombre": "Vaquillona",
-        "ars_kg": 4028.74
+        "ars_kg": 4062.51
       },
       {
         "id": "vaca",
         "nombre": "Vaca",
-        "ars_kg": 2508.9
+        "ars_kg": 2518.43
       }
     ],
-    "indice_general": 3574.78
+    "indice_general": 3746.01
   },
   "chicago": {
-    "fecha": "22/12/2026",
-    "fuente": "CBOT – cierre del martes 22/12 (US$/t), tabla 'Precios de cierre y variaciones respecto al día anterior en U$S/TN 22/12/2026' de BCR reproducida por Ruralnet: soja enero 2027 US$465,74 (−10,56); maíz marzo 2027 US$174,30 (−2,17); trigo Chicago (SRW) marzo 2027 US$201,18 (−3,22). Agroverdad (mismo informe BCR) coincide en las variaciones: soja −2,2%, maíz −1,2%, trigo −1,6%. Corrida 23/12 14:41: el cierre CBOT del 23/12 aún no estaba disponible; se mantiene el del 22/12.",
+    "fecha": "23/12/2026",
+    "fuente": "CBOT – cierre del miércoles 23/12 (US$/t), tabla 'Precios de cierre y variaciones respecto al día anterior en U$S / TN 23/12/2026' de BCR reproducida por Ruralnet: soja enero 2027 US$472,07 (+6,34); maíz marzo 2027 US$175,98 (+1,77); trigo Chicago (SRW) marzo 2027 US$203,29 (+2,20). AFA Diario (CMA-CBOT, 23/12) y Agrofy (soja ene US$472, +6,3; maíz US$176; trigo US$203,3) coinciden.",
     "contratos": [
       {
         "grano": "Soja",
         "posicion": "Ene 2027",
-        "usd": 465.74,
-        "var": -10.56
+        "usd": 472.07,
+        "var": 6.34
       },
       {
         "grano": "Maíz",
         "posicion": "Mar 2027",
-        "usd": 174.3,
-        "var": -2.17
+        "usd": 175.98,
+        "var": 1.77
       },
       {
         "grano": "Trigo",
         "posicion": "Mar 2027",
-        "usd": 201.18,
-        "var": -3.22
+        "usd": 203.29,
+        "var": 2.2
       }
     ]
   }
