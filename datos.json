@@ -1,63 +1,63 @@
 {
-  "actualizado": "2026-12-29T21:41:00-03:00",
-  "actualizado_texto": "Martes 29/12/2026, 21:41 h",
+  "actualizado": "2026-12-30T14:41:00-03:00",
+  "actualizado_texto": "Miércoles 30/12/2026, 14:41 h",
   "pizarra": {
-    "fecha": "28/12/2026",
-    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, 'Precios Pizarra del día 28/12/2026' (cac.bcr.com.ar, publicado el 29/12/2026 10:15 h): soja $580.000 (US$357,80), maíz $287.000 (US$177,05), trigo $332.400 (US$205,06); girasol S/C con estimativo de la Cámara (E) $607.900 (US$375,02) y sorgo S/C con estimativo (E) $291.780 (US$180,00). TC BNA Divisas Comprador 28/12/2026: $1.621,00 informado por la Cámara. La tabla 'Cotizaciones Locales' de bcr.com.ar (columnas 28/12, 23/12, 22/12, 21/12 y 18/12) coincide en soja, trigo y maíz. Precio anterior: pizarra del 23/12 (soja $585.000; trigo $332.100); maíz, girasol y sorgo figuraron S/C el 23/12 sin estimativo confirmado, por lo que su precio anterior queda sin dato. Agrofy (fijación 28/12: soja $580.000, anterior $585.000; trigo $332.400, anterior $332.100) y Radio Rafaela (29/12) coinciden. No hubo pizarra del 24/12; 25/12 feriado. Corrida 29/12 (21:41 h): la pizarra del 29/12 se publica el 30/12 a las 10:15 h; la Cámara (cac.bcr.com.ar) sigue mostrando la del 28/12. Sin cambios.",
-    "tc_divisa_bna_comprador": 1621.0,
+    "fecha": "29/12/2026",
+    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, tabla 'Precios Cámara Arbitral de Cereales de Rosario' de bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0 (columnas 29/12, 28/12, 23/12, 22/12 y 21/12/2026), pizarra del martes 29/12/2026: soja $588.000, maíz $290.000, trigo $335.000, girasol $631.800 y sorgo $299.700 (girasol y sorgo con precio en la tabla, sin marca de estimativo). US$/t calculado como $/t dividido el dólar divisa comprador BNA del 29/12/2026 ($1.620, informado por AFA SCL/CMA 'Monedas: USD BNA Divisa Compra 1620 / Venta 1629'; Ruralnet coincide en $1.620): soja US$362,96, maíz US$179,01, trigo US$206,79, girasol US$390,00, sorgo US$185,00. No se pudo leer la planilla de la Cámara (cac.bcr.com.ar) ni Cadena Láser en esta corrida para confirmar el TC informado por la Cámara. Precio anterior: pizarra del 28/12 (soja $580.000, maíz $287.000, trigo $332.400); para girasol ($607.900) y sorgo ($291.780) se toma el estimativo (E) de la Cámara del 28/12, ya que figuraron S/C en la tabla.",
+    "tc_divisa_bna_comprador": 1620.0,
     "granos": [
       {
         "id": "soja",
         "nombre": "Soja",
-        "ars": 580000,
-        "usd": 357.8,
-        "ars_ant": 585000,
+        "ars": 588000,
+        "usd": 362.96,
+        "ars_ant": 580000,
         "estimado": false
       },
       {
         "id": "maiz",
         "nombre": "Maíz",
-        "ars": 287000,
-        "usd": 177.05,
-        "ars_ant": null,
+        "ars": 290000,
+        "usd": 179.01,
+        "ars_ant": 287000,
         "estimado": false
       },
       {
         "id": "trigo",
         "nombre": "Trigo",
-        "ars": 332400,
-        "usd": 205.06,
-        "ars_ant": 332100,
+        "ars": 335000,
+        "usd": 206.79,
+        "ars_ant": 332400,
         "estimado": false
       },
       {
         "id": "girasol",
         "nombre": "Girasol",
-        "ars": 607900,
-        "usd": 375.02,
-        "ars_ant": null,
-        "estimado": true
+        "ars": 631800,
+        "usd": 390.0,
+        "ars_ant": 607900,
+        "estimado": false
       },
       {
         "id": "sorgo",
         "nombre": "Sorgo",
-        "ars": 291780,
-        "usd": 180.0,
-        "ars_ant": null,
-        "estimado": true
+        "ars": 299700,
+        "usd": 185.0,
+        "ars_ant": 291780,
+        "estimado": false
       }
     ]
   },
   "dolar": {
     "fecha": "29/12/2026",
-    "fuente": "Cierres del martes 29/12/2026. Oficial BNA billete $1.605 compra / $1.655 venta (Cholila Online, 'a cuánto cerraron el oficial, el blue, el MEP y el CCL este 29 de diciembre'; Radio Pacú/Noticias24 coinciden en venta $1.655). Blue $1.700 / $1.720 (Ámbito, 'Dólar blue hoy: a cuánto cerró este martes 29 de diciembre', 17:44 h; Cholila Online coincide). MEP $1.643,95 (iProUP 29/12, 17:30 h, y Cholila Online coinciden; Radio Pacú informa $1.647,40). Mayorista: iProUP informa $1.630,00 (sin cambios) y Radio Pacú $1.629 para el 29/12; ante la diferencia se mantiene el cierre confirmado del 28/12 ($1.630, Ámbito y AFA SCL). Divisa BNA: sin dato confirmado del 29/12; se mantiene la del 28/12, comprador $1.621 / vendedor $1.630 (Bolsa de Cereales de Buenos Aires, 'Cotización DOLAR' Banco Nación), coincidente con el TC BNA Divisas Comprador de la pizarra de la Cámara Arbitral del 28/12.",
+    "fuente": "Cierres del martes 29/12/2026. Oficial BNA billete $1.605 compra / $1.655 venta (Cholila Online, 'a cuánto cerraron el oficial, el blue, el MEP y el CCL este 29 de diciembre'; Radio Pacú/Noticias24 coinciden en venta $1.655). Blue $1.700 / $1.720 (Ámbito, 'Dólar blue hoy: a cuánto cerró este martes 29 de diciembre', 17:44 h; Cholila Online coincide). MEP $1.643,95 (iProUP 29/12, 17:30 h, y Cholila Online coinciden; Radio Pacú informa $1.647,40). Mayorista: iProUP informa $1.630,00 (sin cambios) y Radio Pacú $1.629 para el 29/12; ante la diferencia se mantiene el cierre confirmado del 28/12 ($1.630, Ámbito y AFA SCL). Divisa BNA 29/12/2026: comprador $1.620 / vendedor $1.629 (AFA SCL, 'Mercados en línea', tabla Monedas de CMA; Ruralnet informa Banco Nación $1.620). Corrida 30/12 (14:41 h): la rueda del 30/12 sigue abierta; se mantienen los cierres del 29/12.",
     "cotizaciones": [
       {
         "id": "divisa",
         "nombre": "Divisa BNA",
-        "compra": 1621.0,
-        "venta": 1630.0,
-        "fecha": "28/12/2026"
+        "compra": 1620.0,
+        "venta": 1629.0,
+        "fecha": "29/12/2026"
       },
       {
         "id": "bna",
@@ -86,91 +86,91 @@
     ]
   },
   "futuros_a3": {
-    "fecha": "28/12/2026",
-    "fuente": "A3 Mercados, contratos ROS en US$/t, columna 'Cierre' de la rueda del lunes 28/12/2026 según la tabla de futuros de la Bolsa de Cereales de Buenos Aires (bolsadecereales.com/mercados, 'Cotizaciones del día: 28/12/2026'; la columna 'Anterior' repite el cierre del 23/12, ya que no hubo rueda el 24/12 ni el 25/12): soja Ene '27 US$358,90 (sin cambios); maíz Ene '27 US$181,50 (anterior 184,00); trigo Ene '27 US$209,00 (anterior 211,20). El bloque 'Flash de Cotizaciones' de la Bolsa de Cereales coincide (Rosario Ene: soja 358,9, maíz 181,5, trigo 209). Valor de cierre informado por la Bolsa de Cereales; puede diferir marginalmente del ajuste oficial de A3. Corrida 29/12 (21:41 h): la Bolsa de Cereales sigue mostrando la rueda del 28/12 y no se halló el ajuste A3 del 29/12 en otra fuente confiable; se mantienen los valores del 28/12.",
+    "fecha": "29/12/2026",
+    "fuente": "A3 Mercados, contratos ROS en US$/t, columna 'Ajuste' de la rueda del martes 29/12/2026 según la tabla 'MatbaRofex Agropecuario' de AFA SCL (afascl.coop, 'Mercados en línea', actualizado 29/12/2026 17:12 h): soja Ene '27 US$361,00 (anterior 358,90), maíz Ene '27 US$184,00 (anterior 181,50), trigo Ene '27 US$209,50 (anterior 209,00). Grassi S.A. (29/12) informa subas en Chicago; no se pudo leer bcr.com.ar/es/mercados para cotejar.",
     "contratos": [
       {
         "grano": "Soja",
         "posicion": "Ene 2027",
-        "usd": 358.9
+        "usd": 361.0
       },
       {
         "grano": "Maíz",
         "posicion": "Ene 2027",
-        "usd": 181.5
+        "usd": 184.0
       },
       {
         "grano": "Trigo",
         "posicion": "Ene 2027",
-        "usd": 209.0
+        "usd": 209.5
       }
     ]
   },
   "futuros_cosecha": {
-    "fecha": "28/12/2026",
-    "fuente": "A3 Mercados, columna 'Cierre' de la rueda del lunes 28/12/2026 (contratos ROS, US$/t) según la tabla de futuros de la Bolsa de Cereales de Buenos Aires (bolsadecereales.com/mercados, 'Cotizaciones del día: 28/12/2026'); puede diferir marginalmente del ajuste oficial de A3. Trigo Diciembre 2026: la posición ya no figura en la tabla (vencida), sin dato: usd null. Corrida 29/12 (21:41 h): sin ajuste A3 del 29/12 confirmado; se mantienen los valores del 28/12.",
+    "fecha": "29/12/2026",
+    "fuente": "A3 Mercados, columna 'Ajuste' de la rueda del martes 29/12/2026 (contratos ROS, US$/t) según la tabla 'MatbaRofex Agropecuario' de AFA SCL (afascl.coop, 'Mercados en línea', actualizado 29/12/2026 17:12 h). Trigo Diciembre 2026: posición vencida, ya no figura en la tabla: usd null. Las posiciones de enero 2027 (soja y trigo) vencen en menos de 30 días.",
     "contratos": [
       {
         "id": "soja",
         "grano": "Soja",
         "posicion": "Enero 2027",
-        "usd": 358.9,
+        "usd": 361.0,
         "pago_default": "2027-01-15"
       },
       {
         "id": "soja",
         "grano": "Soja",
         "posicion": "Mayo 2027",
-        "usd": 340.3,
+        "usd": 341.2,
         "pago_default": "2027-05-15"
       },
       {
         "id": "soja",
         "grano": "Soja",
         "posicion": "Julio 2027",
-        "usd": 349.8,
+        "usd": 350.3,
         "pago_default": "2027-07-15"
       },
       {
         "id": "soja",
         "grano": "Soja",
         "posicion": "Septiembre 2027",
-        "usd": 355.3,
+        "usd": 356.0,
         "pago_default": "2027-09-15"
       },
       {
         "id": "soja",
         "grano": "Soja",
         "posicion": "Noviembre 2027",
-        "usd": 360.3,
+        "usd": 361.3,
         "pago_default": "2027-11-15"
       },
       {
         "id": "maiz",
         "grano": "Maíz",
         "posicion": "Abril 2027",
-        "usd": 182.0,
+        "usd": 183.4,
         "pago_default": "2027-04-15"
       },
       {
         "id": "maiz",
         "grano": "Maíz",
         "posicion": "Julio 2027",
-        "usd": 184.0,
+        "usd": 186.1,
         "pago_default": "2027-07-15"
       },
       {
         "id": "maiz",
         "grano": "Maíz",
         "posicion": "Septiembre 2027",
-        "usd": 188.5,
+        "usd": 191.0,
         "pago_default": "2027-09-15"
       },
       {
         "id": "maiz",
         "grano": "Maíz",
         "posicion": "Diciembre 2027",
-        "usd": 193.0,
+        "usd": 196.2,
         "pago_default": "2027-12-15"
       },
       {
@@ -184,28 +184,28 @@
         "id": "trigo",
         "grano": "Trigo",
         "posicion": "Enero 2027",
-        "usd": 209.0,
+        "usd": 209.5,
         "pago_default": "2027-01-15"
       },
       {
         "id": "trigo",
         "grano": "Trigo",
         "posicion": "Marzo 2027",
-        "usd": 215.0,
+        "usd": 215.6,
         "pago_default": "2027-03-15"
       },
       {
         "id": "trigo",
         "grano": "Trigo",
         "posicion": "Julio 2027",
-        "usd": 221.0,
+        "usd": 222.0,
         "pago_default": "2027-07-15"
       },
       {
         "id": "trigo",
         "grano": "Trigo",
         "posicion": "Diciembre 2027",
-        "usd": 216.5,
+        "usd": 216.0,
         "pago_default": "2027-12-15"
       }
     ]
