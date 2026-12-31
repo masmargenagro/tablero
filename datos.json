@@ -1,63 +1,63 @@
 {
-  "actualizado": "2026-12-30T14:41:00-03:00",
-  "actualizado_texto": "Miércoles 30/12/2026, 14:41 h",
+  "actualizado": "2026-12-30T21:41:00-03:00",
+  "actualizado_texto": "Miércoles 30/12/2026, 21:41 h",
   "pizarra": {
-    "fecha": "29/12/2026",
-    "fuente": "Cámara Arbitral de Cereales – Bolsa de Comercio de Rosario, tabla 'Precios Cámara Arbitral de Cereales de Rosario' de bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0 (columnas 29/12, 28/12, 23/12, 22/12 y 21/12/2026), pizarra del martes 29/12/2026: soja $588.000, maíz $290.000, trigo $335.000, girasol $631.800 y sorgo $299.700 (girasol y sorgo con precio en la tabla, sin marca de estimativo). US$/t calculado como $/t dividido el dólar divisa comprador BNA del 29/12/2026 ($1.620, informado por AFA SCL/CMA 'Monedas: USD BNA Divisa Compra 1620 / Venta 1629'; Ruralnet coincide en $1.620): soja US$362,96, maíz US$179,01, trigo US$206,79, girasol US$390,00, sorgo US$185,00. No se pudo leer la planilla de la Cámara (cac.bcr.com.ar) ni Cadena Láser en esta corrida para confirmar el TC informado por la Cámara. Precio anterior: pizarra del 28/12 (soja $580.000, maíz $287.000, trigo $332.400); para girasol ($607.900) y sorgo ($291.780) se toma el estimativo (E) de la Cámara del 28/12, ya que figuraron S/C en la tabla.",
-    "tc_divisa_bna_comprador": 1620.0,
+    "fecha": "30/12/2026",
+    "fuente": "Cámara Arbitral de Cereales de Rosario, pizarra del miércoles 30/12/2026 según la nota automática de Cadena Láser con datos de la Cámara ('Lo que tenés que saber para mañana jueves 31 en Río Tercero', 30/12/2026 19:10 h; titular de la pizarra del 30/12: soja $587.000 y maíz $289.350): soja $587.000, maíz $289.350, trigo $335.550, girasol $632.190 y sorgo $299.880 (este último informado como estimado de la Cámara). La tabla de bcr.com.ar (copia leída a las 11:32 h) todavía no tenía la columna del 30/12 y la nota de pizarra de Cadena Láser no pudo leerse. US$/t calculado como $/t dividido el dólar divisa comprador BNA del 30/12/2026 ($1.621, informado por Agrofy News citando a BCR 'Banco Nación $1621 para la compra'; coherente con girasol US$390 y sorgo US$185 convertidos por la Cámara). Precio anterior: pizarra del 29/12 (soja $588.000, maíz $290.000, trigo $335.000, girasol $631.800, sorgo $299.700), según la tabla de BCR.",
+    "tc_divisa_bna_comprador": 1621.0,
     "granos": [
       {
         "id": "soja",
         "nombre": "Soja",
-        "ars": 588000,
-        "usd": 362.96,
-        "ars_ant": 580000,
+        "ars": 587000,
+        "usd": 362.12,
+        "ars_ant": 588000,
         "estimado": false
       },
       {
         "id": "maiz",
         "nombre": "Maíz",
-        "ars": 290000,
-        "usd": 179.01,
-        "ars_ant": 287000,
+        "ars": 289350,
+        "usd": 178.5,
+        "ars_ant": 290000,
         "estimado": false
       },
       {
         "id": "trigo",
         "nombre": "Trigo",
-        "ars": 335000,
-        "usd": 206.79,
-        "ars_ant": 332400,
+        "ars": 335550,
+        "usd": 207.0,
+        "ars_ant": 335000,
         "estimado": false
       },
       {
         "id": "girasol",
         "nombre": "Girasol",
-        "ars": 631800,
+        "ars": 632190,
         "usd": 390.0,
-        "ars_ant": 607900,
+        "ars_ant": 631800,
         "estimado": false
       },
       {
         "id": "sorgo",
         "nombre": "Sorgo",
-        "ars": 299700,
+        "ars": 299880,
         "usd": 185.0,
-        "ars_ant": 291780,
-        "estimado": false
+        "ars_ant": 299700,
+        "estimado": true
       }
     ]
   },
   "dolar": {
-    "fecha": "29/12/2026",
-    "fuente": "Cierres del martes 29/12/2026. Oficial BNA billete $1.605 compra / $1.655 venta (Cholila Online, 'a cuánto cerraron el oficial, el blue, el MEP y el CCL este 29 de diciembre'; Radio Pacú/Noticias24 coinciden en venta $1.655). Blue $1.700 / $1.720 (Ámbito, 'Dólar blue hoy: a cuánto cerró este martes 29 de diciembre', 17:44 h; Cholila Online coincide). MEP $1.643,95 (iProUP 29/12, 17:30 h, y Cholila Online coinciden; Radio Pacú informa $1.647,40). Mayorista: iProUP informa $1.630,00 (sin cambios) y Radio Pacú $1.629 para el 29/12; ante la diferencia se mantiene el cierre confirmado del 28/12 ($1.630, Ámbito y AFA SCL). Divisa BNA 29/12/2026: comprador $1.620 / vendedor $1.629 (AFA SCL, 'Mercados en línea', tabla Monedas de CMA; Ruralnet informa Banco Nación $1.620). Corrida 30/12 (14:41 h): la rueda del 30/12 sigue abierta; se mantienen los cierres del 29/12.",
+    "fecha": "30/12/2026",
+    "fuente": "Cierres del miércoles 30/12/2026 (última rueda del año). Oficial BNA billete $1.605 / $1.655 (El Litoral y La Noticia 1 coinciden). Blue $1.695 / $1.715 (Ámbito, 'Dólar blue hoy: a cuánto cerró este miércoles 30 de diciembre', 17:45 h; El Litoral y La Noticia 1 coinciden). Mayorista $1.630 (Ámbito; La Noticia 1 informa $1.621 / $1.630). MEP $1.659,21 (Ámbito); otras fuentes informan $1.657,34 (El Litoral) y $1.662,32 (La Noticia 1). Divisa BNA comprador $1.621, el dólar informado para la pizarra del 30/12 (Agrofy News citando a BCR); vendedor sin dato confirmado (Agrofy informa un vendedor menor al comprador, inconsistente), se deja null.",
     "cotizaciones": [
       {
         "id": "divisa",
         "nombre": "Divisa BNA",
-        "compra": 1620.0,
-        "venta": 1629.0,
-        "fecha": "29/12/2026"
+        "compra": 1621.0,
+        "venta": null,
+        "fecha": "30/12/2026"
       },
       {
         "id": "bna",
@@ -75,19 +75,19 @@
         "id": "mep",
         "nombre": "MEP",
         "compra": null,
-        "venta": 1643.95
+        "venta": 1659.21
       },
       {
         "id": "blue",
         "nombre": "Blue",
-        "compra": 1700.0,
-        "venta": 1720.0
+        "compra": 1695.0,
+        "venta": 1715.0
       }
     ]
   },
   "futuros_a3": {
     "fecha": "29/12/2026",
-    "fuente": "A3 Mercados, contratos ROS en US$/t, columna 'Ajuste' de la rueda del martes 29/12/2026 según la tabla 'MatbaRofex Agropecuario' de AFA SCL (afascl.coop, 'Mercados en línea', actualizado 29/12/2026 17:12 h): soja Ene '27 US$361,00 (anterior 358,90), maíz Ene '27 US$184,00 (anterior 181,50), trigo Ene '27 US$209,50 (anterior 209,00). Grassi S.A. (29/12) informa subas en Chicago; no se pudo leer bcr.com.ar/es/mercados para cotejar.",
+    "fuente": "A3 Mercados, contratos ROS en US$/t, columna 'Ajuste' de la rueda del martes 29/12/2026 según la tabla 'MatbaRofex Agropecuario' de AFA SCL (afascl.coop, 'Mercados en línea', actualizado 29/12/2026 17:12 h): soja Ene '27 US$361,00 (anterior 358,90), maíz Ene '27 US$184,00 (anterior 181,50), trigo Ene '27 US$209,50 (anterior 209,00). Grassi S.A. (29/12) informa subas en Chicago; no se pudo leer bcr.com.ar/es/mercados para cotejar. Corrida 30/12 (21:41 h): no se pudieron confirmar los ajustes del 30/12 (Agrofy solo informa valores redondeados: soja enero US$359, maíz marzo US$181, trigo enero US$210); se mantienen los ajustes del 29/12.",
     "contratos": [
       {
         "grano": "Soja",
@@ -108,7 +108,7 @@
   },
   "futuros_cosecha": {
     "fecha": "29/12/2026",
-    "fuente": "A3 Mercados, columna 'Ajuste' de la rueda del martes 29/12/2026 (contratos ROS, US$/t) según la tabla 'MatbaRofex Agropecuario' de AFA SCL (afascl.coop, 'Mercados en línea', actualizado 29/12/2026 17:12 h). Trigo Diciembre 2026: posición vencida, ya no figura en la tabla: usd null. Las posiciones de enero 2027 (soja y trigo) vencen en menos de 30 días.",
+    "fuente": "A3 Mercados, columna 'Ajuste' de la rueda del martes 29/12/2026 (contratos ROS, US$/t) según la tabla 'MatbaRofex Agropecuario' de AFA SCL (afascl.coop, 'Mercados en línea', actualizado 29/12/2026 17:12 h). Trigo Diciembre 2026: posición vencida, ya no figura en la tabla: usd null. Las posiciones de enero 2027 (soja y trigo) vencen en menos de 30 días. Corrida 30/12 (21:41 h): sin ajustes del 30/12 confirmados por posición; se mantienen los del 29/12.",
     "contratos": [
       {
         "id": "soja",
@@ -211,35 +211,35 @@
     ]
   },
   "hacienda": {
-    "fecha": "22/12/2026",
-    "fuente": "Mercado Agroganadero de Cañuelas, rueda del martes 22/12 (7.848 vacunos según Ruralnet; La Nación informa 7.731 ingresados). Promedios por categoría ($/kg vivo) según Ruralnet, que cita la planilla de precios definitivos del MAG (15:05 h): novillos $3.963,32, novillitos $4.345,54, vaquillonas $4.062,51, vacas $2.518,43, total $3.745,97. Índice Novillo (INMAG) $3.963,319 e Índice General (IGMAG) $3.746,005 según La Nación, que cita al MAG. La rueda del miércoles 23/12 (553 cabezas, sin INMAG/IGMAG) no se usa por baja representatividad. Corridas 24/12 y 25/12: sin rueda representativa posterior al 22/12 (25/12 feriado). Se mantienen los valores del 22/12. Corrida 28/12: la rueda del lunes 28/12 figuraba 'Operando' en el sitio del MAG, sin INMAG/IGMAG publicados; Agrofy muestra como último INMAG el del 22/12 ($3.963,32). Se mantienen los valores del 22/12. Corrida 28/12 (21:41 h): la rueda del lunes 28/12 se cerró con solo 57 animales comercializados (Ruralnet), sin representatividad y sin INMAG/IGMAG confirmados; se mantienen los valores del 22/12. Corrida 29/12 (14:41 h): la rueda del martes 29/12 (8.371 animales ingresados) solo tenía precios provisorios (Radio Rafaela, 12:02 h) y aún no se publicaron los promedios definitivos ni INMAG/IGMAG; se mantienen los valores del 22/12. Corrida 29/12 (21:41 h): La Nación (15:51 h, cita al MAG) informa para la rueda del 29/12 un Índice Novillo (INMAG) de $4.233,347 (+6,81%) y un Índice General (IGMAG) de $3.962,724 (+5,78%), con 8.371 animales ingresados; Ruralnet informa 8.349 vacunos comercializados y promedio general $3.962,42. Los promedios por categoría solo se obtuvieron como provisorios (Radio Rafaela, 12:02 h: novillito $4.444,36, vaquillona $4.303,81, vaca $2.709,41) y no se pudo leer la planilla definitiva; para no mezclar fechas dentro del bloque se mantienen los valores definitivos del 22/12.",
+    "fecha": "29/12/2026",
+    "fuente": "Mercado Agroganadero de Cañuelas, rueda del martes 29/12/2026 (8.349 vacunos comercializados según Ruralnet; 8.371 ingresados según La Nación). Promedios por categoría ($/kg vivo) según Ruralnet, que cita la planilla de precios definitivos del MAG: novillos $4.233,35, novillitos $4.436,02, vaquillonas $4.300,64, vacas $2.712,56, total $3.962,42. Índice Novillo (INMAG) $4.233,347 (+6,81%) e Índice General (IGMAG) $3.962,724 (+5,78%) según La Nación, que cita al MAG. La rueda del miércoles 30/12 (440 cabezas, precios definitivos: novillos $3.883,11, novillitos $4.534,35, vaquillonas $3.526,51, vacas $2.451,80, total $3.632,54) no se usa por baja representatividad.",
     "categorias": [
       {
         "id": "novillo",
         "nombre": "Novillo (INMAG)",
-        "ars_kg": 3963.32
+        "ars_kg": 4233.35
       },
       {
         "id": "novillito",
         "nombre": "Novillito",
-        "ars_kg": 4345.54
+        "ars_kg": 4436.02
       },
       {
         "id": "vaquillona",
         "nombre": "Vaquillona",
-        "ars_kg": 4062.51
+        "ars_kg": 4300.64
       },
       {
         "id": "vaca",
         "nombre": "Vaca",
-        "ars_kg": 2518.43
+        "ars_kg": 2712.56
       }
     ],
-    "indice_general": 3746.01
+    "indice_general": 3962.72
   },
   "chicago": {
     "fecha": "29/12/2026",
-    "fuente": "CBOT – cierre del martes 29/12/2026 en US$/t según la tabla de la Bolsa de Comercio de Rosario reproducida por Ruralnet ('Mercado de granos: subieron soja, maíz y girasol', 29/12/2026, 'Fuente: BCR'): soja enero 2027 US$465,09 (+2,66), maíz marzo 2027 US$175,49 (+3,05), trigo Chicago marzo 2027 US$201,45 (+3,77); variaciones diarias tal como las publica BCR (el texto informa subas de 1,9% en trigo, 1,8% en maíz y 0,6% en soja). Coherente con Farm Futures/Farm Progress (29/12): maíz marzo US$4,45/bu (≈US$175,2/t) y trigo CBOT marzo US$5,4675/bu (≈US$200,9/t). La diferencia entre el cierre anterior del tablero y el actual puede no coincidir exactamente con la variación informada por BCR.",
+    "fuente": "CBOT – cierre del martes 29/12/2026 en US$/t según la tabla de la Bolsa de Comercio de Rosario reproducida por Ruralnet ('Mercado de granos: subieron soja, maíz y girasol', 29/12/2026, 'Fuente: BCR'): soja enero 2027 US$465,09 (+2,66), maíz marzo 2027 US$175,49 (+3,05), trigo Chicago marzo 2027 US$201,45 (+3,77); variaciones diarias tal como las publica BCR (el texto informa subas de 1,9% en trigo, 1,8% en maíz y 0,6% en soja). Coherente con Farm Futures/Farm Progress (29/12): maíz marzo US$4,45/bu (≈US$175,2/t) y trigo CBOT marzo US$5,4675/bu (≈US$200,9/t). La diferencia entre el cierre anterior del tablero y el actual puede no coincidir exactamente con la variación informada por BCR. Corrida 30/12 (21:41 h): no se obtuvo el cierre del 30/12 con variación en US$/t de fuente confiable (Agrofy informa soja US$465,28, maíz US$174,80 y trigo US$202,46 solo con variaciones porcentuales, inconsistentes para maíz); se mantiene el cierre del 29/12.",
     "contratos": [
       {
         "grano": "Soja",
